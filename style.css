@@ -10,7 +10,7 @@ html {
 body {
     color: black;
     width: 600px;
-    height: 600px;
+    height: 2000px;
     margin: 0 auto;
     background-color:aliceblue;
     padding: 0 20px 20px 20px;
@@ -22,14 +22,52 @@ hr {
     color: solid black;
 }
 
-.wrapper {
-  display: flex;
-  align-items: flex-start;
+.Vault {
+    position: relative;
 }
 
-.wrapper > * {
-  margin: -350px;
+.image {
+    position: absolute;
+    top: -100px;
+    left: 105%;
 }
 
-img {
+a:hover { color:violet}
+
+.hover-word:hover {
+    color:black;
+    cursor: pointer;
+}
+.hover-word:hover {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+.hover-word:hover {
+    transform: scale(1,2);
+}
+.button {
+    background: royalblue;
+    color: white;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.button:hover {
+    transform: scale(1.08);
+    background-color: darkblue;
+}
+
+.animated {
+    width: 100px;
+    height: 100px;
+    padding: 0 20px 20px 20px;
+    background-color: white;
+    border: solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+
 }

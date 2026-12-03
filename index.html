@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href="styles/style.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
@@ -14,16 +14,32 @@
 <p>If you'd like to view my youtube channel, please, view it <a href="https://www.youtube.com/@Enzonical">here</a></p>
 <hr>
 <img src="images.jpg" width="300px">
-<p>I like Minecraft btw, incase you couldn't tell by the image...</p>
-<div class="wrapper">
-    <div class=""box">
-        <img 
-        src="minecraft.gif" 
-        alt="a spinning logo">
-    </div>
+<p>I like <span style="color:green"><i>Minecraft</i></span>, incase you couldn't tell by the image...</p>
+<hr>
+<p>I also enjoy <span style="color:blue"><i>Fallout</i></span> The entire game franchise! Except for a select few of course: <span style="color:brown"><i>Brotherhood of Steel</i> & <i>Tactics</i>...</span></p>
+<div class="Vault">
+<img class="image" src="VaultBoy.png" width="250px"; hieght="250px" alt="">
+</div>
+<hr>
+<p>Overall, i'm a <b><span class="hover-word">HUGE</span></b> fan of videogames, but when it comes to the type of gamer I am, I am a <i>Critcal Gamer</i> which you can learn more about <a href="about.html">here</a>.</p>
+<hr>
+<button class="button">Cool Button</button> <p>This button done nothing!</p>
+<hr>
+<img src="image0.jpeg" width="300px">
+<p>This is me, Andrew H.</p>
+<hr>
+<div class="animated">
+    <a href="hardware.html"><h2>Hardware!</h1></a>
+</div>
+<div id="clickable">random garbage</div>
 
+<script>
+document.getElementById("clickable").onclick = (event) => {
+    event.currentTarget.innerHTML = "Not Useless!";
+    event.currentTarget.classList.add("some-css-class");
+}
 
-
+</script>
 
 </body>
 </html>

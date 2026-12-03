@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style3.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Weird Hardware Quiz!</h1>
+    <hr>
+
+    <p>If the GPU were to be an organ, what would it be?</p>
+<div id="question1">
+    <li>Eyes</li>
+</div>
+<div id="question1A">
+    <li>Heart</li>
+    <li>Hands</li>
+    <li>Brain</li>
+</div>
+<img src="GPU.png" width="100px">
+<hr>
+    <script>
+document.getElementById("question1").onclick = event => {
+    event.currentTarget.innerHTML = "Correct";
+    event.currentTarget.classList.add("some-css-class");
+}
+    </script>
+    <script>
+        document.getElementById("question1A").onclick = event => {
+             event.currentTarget.innerHTML = "WRONG!!!!!";
+    event.currentTarget.classList.add("some-css-class");
+        }
+    </script>
+
+    <p>If the CPU were to be an organ, what would it be?</p>
+
+    <div id="question2">
+    <li>Heart</li>
+    <li>Eyes</li>
+    <li>Hands</li>
+    </div>
+    <div id="question2A">
+    <li>Brain</li>
+    </div>
+    <img src="Processor.png" width="100px">
+
+    <script>
+        document.getElementById("question2").onclick = event => {
+            event.currentTarget.innerHTML ="DUMBASS!!!"
+            event.currentTarget.classList.add("some-css-class")
+        }
+    </script>
+    <script>
+        document.getElementById("question2A").onclick = event => {
+             event.currentTarget.innerHTML ="Correctamoondo!"
+            event.currentTarget.classList.add("some-css-class")
+        }
+    </script>
+    <hr>
+  <p>if RAM was a bodypart, what would it be?</p>
+  <div id="question3A">
+  <li>Torso</li></div>
+    <div id="question3">
+    <li>Hands</li>
+    </div>
+    <div id="question3B"><li>Feet</li>
+    <li>Face</li>
+</div>
+<img src="RAM.png" width="100px"><img id="picture" src="RamAltman.png" width="100px">
+<script>
+    document.getElementById("question3").onclick = event => {
+        event.currentTarget.innerHTML = "Correctalectadingdong!"
+        event.currentTarget.classList.add("some-css-class")
+    }
+</script>
+<script>
+    document.getElementById("question3A").onclick = event => {
+        event.currentTarget.innerHTML = "Legit Stupid"
+        event.currentTarget.classlist.add("some-css-class")
+    }
+</script>
+<script>
+    document.getElementById("question3B").onclick = event => {
+        event.currentTarget.innerHTML = "Legit Stupid"
+        event.currentTarget.classList.add("some-css-class")
+    }
+</script>
+<hr>
+<h1>How did you do? Lemme guess.... BAD! /jk you probabaly did good!</h1>
+<hr>
+<h1>Hardware's a cool Thing!</h1>
+<hr>
+<p>Hardware is a very interesting thing, and its pretty much the building blocks of all computers, as well, its what makes a computer! The GPU could be seen as the eyes, as it helps you see what the computer sees. The CPU is the brain! its the central processing unit of all the things the computer does. The the RAM, it's the hands. It deals with what your activley doing, it holds what your activley doing, like hands!</p>
+
+  
+
+
+
+
+</body>
+</html>
